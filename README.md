@@ -21,9 +21,11 @@ This repository contains Python programs and laboratory reports developed during
 ## Lab Exercises
 
 
-| Lab No. | Practical / Experiment | - |
+| Lab No. | Practical / Experiment | Report |
 |:---:|---|:---:|
 | 01 | Caesar Cipher – Encryption and Decryption | [View](Lab01/caeser_chiper.md) |
+| 02 | Polyalphabetic Cipher – Encryption and Decryption | [View](Lab02/polyalphabetic.md) |
+| 03 | Rail Fence Cipher – Encryption and Decryption | [View](Lab03/rain_fence.md) |
 
 
 
@@ -36,8 +38,16 @@ Cryptography-and-Network-Security/
 ├── README.md
 │
 ├── Lab01/
-│   ├── caesar_cipher.py
+│   ├── caeser_cipher.py
 │   └── caeser_chiper.md
+│
+├── Lab02/
+│   ├── polyalphabetic.py
+│   └── polyalphabetic.md
+│
+├── Lab03/
+│   ├── rain_fence_cipher.py
+│   └── rain_fence.md
 │
 
 ```
